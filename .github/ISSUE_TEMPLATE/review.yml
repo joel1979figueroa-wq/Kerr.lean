@@ -1,0 +1,42 @@
+name: Independent review
+description: Give a focused review of the Inverted-Void Framework
+labels:
+  - review
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reviewing this speculative framework. Please keep the review evidence-based and identify the exact claim being assessed.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Review area
+      options:
+        - Physics
+        - Mathematics
+        - Lean 4 formalization
+        - Dashboard reproducibility
+        - Documentation and terminology
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Exact claim or artifact
+      description: Link or quote the PDF section, equation, theorem, or screenshot being reviewed.
+    validations:
+      required: true
+  - type: textarea
+    id: assessment
+    attributes:
+      label: Assessment
+      description: Explain what follows, what is uncertain, and what assumptions or evidence are missing.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Counterexample or reproducible correction
+      description: Provide a derivation, source, test case, or minimal example when possible.
+    validations:
+      required: false
